@@ -1,0 +1,138 @@
+<html>
+   <head>
+    <title>Gallery</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+      }
+      h1 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 40px;
+        color: #232F3E;
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+      .gallery-scroll {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 30px;
+        padding: 20px 0 40px 0;
+        scroll-behavior: smooth;
+        justify-content: flex-start;
+        align-items: flex-start;
+        width: 100vw;
+        box-sizing: border-box;
+      }
+      .figure-container {
+        position: relative;
+        display: inline-block;
+        min-width: 350px;
+        max-width: 500px;
+        margin: 0;
+        flex: 0 0 auto;
+      }
+      .figure-img {
+        display: block;
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+      .figcaption-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.6);
+        color: #fff;
+        padding: 20px 10px 10px 10px;
+        box-sizing: border-box;
+        text-align: left;
+        border-radius: 0 0 10px 10px;
+      }
+      .figcaption-overlay h2 {
+        margin: 0 0 5px 0;
+        font-size: 1.3em;
+      }
+      .figcaption-overlay p {
+        margin: 0;
+        font-size: 1em;
+      }
+      /* Hide scroll bar for Chrome, Safari and Opera */
+      .gallery-scroll::-webkit-scrollbar {
+        display: none;
+      }
+      /* Hide scroll bar for IE, Edge and Firefox */
+      .gallery-scroll {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+      }
+    </style>
+   </head> 
+   <body>
+    <center>
+      <h1>Gallery</h1>
+      <div class="gallery-scroll">
+        <figure class="figure-container">
+          <img class="figure-img" src="https://www.holidify.com/images/bgImages/INDIA.jpg" />
+          <figcaption class="figcaption-overlay">
+            <h2>Taj Mahal</h2>
+            <p>The Taj Mahal is a white marble mausoleum in Agra, India,
+            commissioned by Mughal Emperor Shah Jahan in 1632 to house the tomb of his beloved wife, 
+            Mumtaz Mahal, who died in 1631.</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/12/56/fd/28.jpg" />
+          <figcaption class="figcaption-overlay">
+            <h2>Golden Temple</h2>
+            <p>The Golden Temple (Sri Harmandir Sahib) in Amritsar, Punjab, India,
+            is the most sacred site for Sikhs and is known for its distinctive gold-plated domes and surrounding Amrit Sarovar (pool of nectar).</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://s7ap1.scene7.com/is/image/incredibleindia/gateway-of-india-mumbai-maharashtra-2-attr-hero?qlt=82&ts=1742162842869" />
+          <figcaption class="figcaption-overlay">
+            <h2>Gate Way of India</h2>
+            <p>The Gateway of India is an iconic monument in Mumbai, built to commemorate the 1911 visit of King George V and Queen Mary to India</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://remotetraveler.com/wp-content/uploads/2014/10/Mysore-Palace2.jpg" />
+          <figcaption class="figcaption-overlay">
+            <h2>Mysore Palace</h2>
+            <p>Mysore Palace, also known as Amba Vilas Palace, is a historic and royal residence in Mysore, Karnataka, India,
+            built between 1897 and 1912 in the Indo-Saracenic style</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNQB1Z5U6sEplSzJPG_mSoedMvXRmWRM1g2fRoNT8Pbw7N-hAK0acfXTFFdciT0MCHzFXTf-6VhLHPSlu3n5sDhqQXvzVAz3c33TTnObx5Ve8tORPANckNE0H0-t4_yBGUP0I7ZFiYZnmX5DxFjzoEqfQRusX4hb-cpXumG26OxHPkOK5i8FFW8E2peZc/s1024/Hawa%20Mahal-%20The%20Iconic%20%22Palace%20of%20Winds%22%20in%20Jaipur-1.jpg" />
+          <figcaption class="figcaption-overlay">
+            <h2>Hawa Mahal</h2>
+            <p>The Hawa Mahal, or "Palace of Winds," is a five-story structure in Jaipur, India,
+            built in 1799 by Maharaja Sawai Pratap Singh</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://static.toiimg.com/thumb/msid-51611253,width=1200,height=900/51611253.jpg" />
+          <figcaption class="figcaption-overlay">
+            <h2>Jog Falls</h2>
+            <p>Jog Falls is one of India's highest waterfalls, located in the Shimoga district of Karnataka,
+               formed by the Sharavathi River</p>
+          </figcaption>
+        </figure>
+        <figure class="figure-container">
+          <img class="figure-img" src="https://s7ap1.scene7.com/is/image/incredibleindia/amber-fort-jaipur-rajasthan-1-attr-hero?qlt=82&ts=1742157903972" />
+          <figcaption class="figcaption-overlay">
+            <h2>Amber Palace</h2>
+            <p>Amber Palace, or Amber Fort, is a UNESCO World Heritage site and a major tourist attraction located near Jaipur, India,
+               known for its stunning architecture blending Hindu and Mughal styles, with elements of sandstone, marble, and intricate inlay work.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </center>
+   </body>
+</html>

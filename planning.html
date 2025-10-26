@@ -1,0 +1,230 @@
+<html>
+  <head>
+    <title>Hotel Booking</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        max-width: 800px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+      }
+      .desc {
+        margin-bottom: 25px;
+        color: #555;
+        font-size: 1.1em;
+      }
+      .hotels-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-bottom: 30px;
+        justify-content: center;
+      }
+      .hotel-card {
+        background: #f0f8ff;
+        border: 1px solid #b3c6e7;
+        border-radius: 8px;
+        width: 230px;
+        padding: 10px 10px 15px 10px;
+        box-sizing: border-box;
+        text-align: center;
+        position: relative;
+        transition: box-shadow 0.2s;
+      }
+      .hotel-card:hover {
+        box-shadow: 0 4px 16px rgba(41,128,185,0.15);
+      }
+      .hotel-card img {
+        width: 210px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 8px;
+      }
+      .hotel-radio {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        transform: scale(1.2);
+      }
+      .hotel-name {
+        font-size: 1.1em;
+        font-weight: bold;
+        color: #232F3E;;
+        margin-bottom: 4px;
+      }
+      .hotel-location {
+        font-size: 0.95em;
+        color: #555;
+        margin-bottom: 6px;
+      }
+      .hotel-stars {
+        color: #f39c12;
+        font-size: 1em;
+        margin-bottom: 6px;
+      }
+      .hotel-features {
+        font-size: 0.9em;
+        color: #444;
+        margin-bottom: 0;
+        padding-left: 15px;
+        text-align: left;
+      }
+      label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+      input, select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1em;
+      }
+      .transport-options {
+        margin: 20px 0;
+      }
+      .transport-options label {
+        font-weight: normal;
+        margin-right: 20px;
+      }
+      button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 12px;
+        background:#232F3E;;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-size: 1.1em;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1c5980;
+      }
+    </style>
+    <script>
+      // Optional: Scroll to booking form after selecting a hotel
+      function scrollToBooking() {
+        document.getElementById('booking-form').scrollIntoView({behavior: 'smooth'});
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Hotel Booking</h1>
+      <div class="desc">
+        Select your preferred hotel, view its details, and book your stay with convenient transport options.
+      </div>
+
+      <form id="hotel-selection">
+        <div class="hotels-list">
+          <div class="hotel-card">
+            <input class="hotel-radio" type="radio" name="hotel" id="hotel1" value="Grand Palace Hotel" onclick="scrollToBooking()" required>
+            <img src="https://r1imghtlak.mmtcdn.com/9c0e6366adfd11eda6d40a58a9feac02.jpg" alt="Grand Palace Hotel">
+            <div class="hotel-name">Grand Palace Hotel</div>
+            <div class="hotel-location">MG Road, Bengaluru</div>
+            <div class="hotel-stars">★★★★☆</div>
+            <ul class="hotel-features">
+              <li>Free Wi-Fi</li>
+              <li>Swimming Pool</li>
+              <li>Spa & Wellness</li>
+              <li>Complimentary Breakfast</li>
+            </ul>
+          </div>
+          <div class="hotel-card">
+            <input class="hotel-radio" type="radio" name="hotel" id="hotel2" value="Seaside Resort" onclick="scrollToBooking()">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/bf/27/4a/caption.jpg?w=300&h=-1&s=1" alt="Seaside Resort">
+            <div class="hotel-name">Seaside Resort</div>
+            <div class="hotel-location">Marina Beach, Chennai</div>
+            <div class="hotel-stars">★★★★★</div>
+            <ul class="hotel-features">
+              <li>Beach Access</li>
+              <li>Infinity Pool</li>
+              <li>Kids Play Area</li>
+              <li>Multi-cuisine Restaurant</li>
+            </ul>
+          </div>
+          <div class="hotel-card">
+            <input class="hotel-radio" type="radio" name="hotel" id="hotel3" value="Mountain View Inn" onclick="scrollToBooking()">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/36/bd/48/hotel-mount-view.jpg?w=900&h=500&s=1" alt="Mountain View Inn">
+            <div class="hotel-name">Mountain View Inn</div>
+            <div class="hotel-location">Ooty, Tamil Nadu</div>
+            <div class="hotel-stars">★★★☆☆</div>
+            <ul class="hotel-features">
+              <li>Scenic Views</li>
+              <li>Bonfire Nights</li>
+              <li>Free Parking</li>
+              <li>Pet Friendly</li>
+            </ul>
+          </div>
+          <div class="hotel-card">
+            <input class="hotel-radio" type="radio" name="hotel" id="hotel4" value="City Comfort Hotel" onclick="scrollToBooking()">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/659405985.jpg?k=68a3d4b49e49a194d99eeba03fb1a2096032005e2bb04dc36013cc5b8b0ad68e&o=&hp=1" alt="City Comfort Hotel">
+            <div class="hotel-name">City Comfort Hotel</div>
+            <div class="hotel-location">Connaught Place, Delhi</div>
+            <div class="hotel-stars">★★★★☆</div>
+            <ul class="hotel-features">
+              <li>Central Location</li>
+              <li>Business Center</li>
+              <li>24/7 Room Service</li>
+              <li>Airport Shuttle</li>
+            </ul>
+          </div>
+        </div>
+      </form>
+
+      <form id="booking-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="checkin">Check-in Date</label>
+        <input type="date" id="checkin" name="checkin" required />
+
+        <label for="checkout">Check-out Date</label>
+        <input type="date" id="checkout" name="checkout" required />
+
+        <label for="room">Room Type</label>
+        <select id="room" name="room">
+          <option>Single Room - 1 Adult</option>
+          <option>Double Room - 2 Adults</option>
+          <option>Deluxe Suite - 2 Adults + 1 Child</option>
+          <option>Family Suite - 4 Adults</option>
+        </select>
+
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests" name="guests" min="1" max="10" value="1" required />
+
+        <div class="transport-options">
+          <label>Transport Options:</label>
+          <label><input type="radio" name="transport" value="Airport Pickup" required /> Airport Pickup</label>
+          <label><input type="radio" name="transport" value="Railway Station Pickup" /> Railway Station Pickup</label>
+          <label><input type="radio" name="transport" value="Private Car" /> Private Car</label>
+          <label><input type="radio" name="transport" value="No Transport Needed" /> No Transport Needed</label>
+        </div>
+
+        <label for="requests">Special Requests</label>
+        <textarea id="requests" name="requests" rows="3" placeholder="Any special requests?"></textarea>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </body>
+</html>
